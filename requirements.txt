@@ -1,5 +1,6 @@
 matplotlib==3.11.2
 numpy==2.5.3
+opencv-python==5.1.0.95
 pandas==3.0.6
 pillow==13.0.0
 plotly==7.1.0
